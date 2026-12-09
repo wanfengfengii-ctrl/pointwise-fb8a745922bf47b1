@@ -2,6 +2,6 @@
   "version": 1,
   "kind": "cli",
   "setup": [],
-  "verify": ["python3", "-B", "-m", "unittest", "-v", "test_live"],
-  "demo": ["python3", "-B", "workbench.py", "demo-live"]
+  "verify": ["python3", "-B", "offline_trial.py", "verify"],
+  "demo": ["python3", "-B", "offline_trial.py", "demo"]
 }
